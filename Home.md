@@ -69,6 +69,7 @@ Logs
 * [[Seafile synchronization algorithm]]
 * [[Seafile web API]]
 * [[Seafile Python API]]
+* [[Setup develop environment]]
 
 ## Sources
 
