@@ -67,25 +67,30 @@ haiwen
    -- seafile-data
 </pre>
 
-1. Stop the current server first as for any upgrade 
-```sh
-seafile-server-1.5.0/seahub.sh stop
-seafile-server-1.5.0/seafile.sh stop
-```
+1. Stop the current server first as for any upgrade
+
+    ```sh
+    seafile-server-1.5.0/seahub.sh stop
+    seafile-server-1.5.0/seafile.sh stop
+    ```
+
 1. For this type of upgrade, you only need to update the avatar link. We provide a script for you, just run it:
-```sh
-cd seafile-server-1.5.1
-upgrade/minor-upgrade.sh
-```
+
+    ```sh
+    cd seafile-server-1.5.1
+    upgrade/minor-upgrade.sh
+    ```
 
 1. Start the new server version as for any upgrade 
-```sh
-cd ..
-seafile-server-1.5.1/seafile.sh start
-seafile-server-1.5.1/seahub.sh start
-```
+
+    ```sh
+    cd ..
+    seafile-server-1.5.1/seafile.sh start
+    seafile-server-1.5.1/seahub.sh start
+    ```
 
 1. If the new version works file, the old version can be removed
-```sh
-rm -rf seafile-server-1.5.0
-```
+
+    ```sh
+    rm -rf seafile-server-1.5.0
+    ```
