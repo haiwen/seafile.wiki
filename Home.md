@@ -1,5 +1,3 @@
-#218 
-
 We are going to move all the server documents to http://manual.seafile.com/
 
 ## Deploy/Upgrade Seafile Server
