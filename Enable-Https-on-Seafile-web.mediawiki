@@ -1,4 +1,0 @@
-See 
-
-* [[Enable Https on Seafile web with Apache]]
-* [[Enable Https on Seafile web with nginx]]
