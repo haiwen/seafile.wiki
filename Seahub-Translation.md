@@ -1,11 +1,10 @@
 ## Translate ##
 
 1. Locate the translation files in the seafile-server-lastest/seahub/ directory:
-
-  `For Seahub: /media/assets/scripts/i18n/<lang-code>/djangojs.js`
-  `For Markdown editor: /media/locales/<lang-code>/seafile-editor.json`
-  `For example, if you want to edit the Russion translation, you find the two files in /seafile-server-latest/seahub/media/assets/scripts/i18n/ru/djangojs.js and /seafile-server-latest/seahub/media/locales/ru/seafile-editor.json.`
-  `If there is no translation for your language, create a new folder matching your language code and copy-paste the contents of another language folder in your newly created one. (Don't copy from the 'en' folder because it does not contain the strings to be translated.)` 
+> For Seahub: /media/assets/scripts/i18n/<lang-code>/djangojs.js
+> For Markdown editor: /media/locales/<lang-code>/seafile-editor.json
+> For example, if you want to edit the Russion translation, you find the two files in /seafile-server-latest/seahub/media/assets/scripts/i18n/ru/djangojs.js and /seafile-server-latest/seahub/media/locales/ru/seafile-editor.json.
+> If there is no translation for your language, create a new folder matching your language code and copy-paste the contents of another language folder in your newly created one. (Don't copy from the 'en' folder because it does not contain the strings to be translated.) 
 
 2. Edit the files using an UTF-8 editor
 
