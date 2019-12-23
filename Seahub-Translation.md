@@ -9,8 +9,9 @@ If there is no translation for your language, create a new folder matching your 
 ```
 
 2. Edit the files using an UTF-8 editor
-
-  `Non-ASCII-characters in the djangojs.js file need to be represented by their UTF-8 hexadecimal character code; you can use all UTF-8 supported characters in the seafile-editor.json. `
+```
+Non-ASCII-characters in the djangojs.js file need to be represented by their UTF-8 hexadecimal character code; you can use all UTF-8 supported characters in the seafile-editor.json.
+```
 
 3. Save your changes. 
 
