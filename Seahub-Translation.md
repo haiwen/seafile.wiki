@@ -1,1 +1,1 @@
-Please find new document on: https://download.seafile.com/published/seafile-manual/develop/translation.md
+Please find new document on: https://manual.seafile.com/develop/translation/
